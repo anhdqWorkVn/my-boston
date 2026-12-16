@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Head: Page settings, title, and CSS -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Anh Dinh about the My Boston website.">
+    <meta name="author" content="Anh Dinh">
+    <title>Contact | My Boston</title>
+
+    <!-- CSS: One file (collect.css) loads all of the other CSS files -->
+    <link rel="stylesheet" href="styles/collect.css">
+</head>
+
+<!--==========================================-->
+
+<body class="line-blue">
+
+    <!-- Navigation Bar: Site name, menu button (phones), and links to every page -->
+    <nav class="main-nav" id="main-nav">
+        <a href="index.html" class="brand">My Boston</a>
+        <button type="button" class="menu-button" id="menu-button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+        <ul id="nav-links">
+            <li><a href="index.html"><span class="stop" aria-hidden="true"></span>Home</a></li>
+            <li><a href="about.html"><span class="stop" aria-hidden="true"></span>About Boston</a></li>
+            <li><a href="attractions.html"><span class="stop" aria-hidden="true"></span>Attractions</a></li>
+            <li><a href="funfacts.html"><span class="stop" aria-hidden="true"></span>Fun Facts</a></li>
+            <li><a href="weather.html"><span class="stop" aria-hidden="true"></span>Weather</a></li>
+            <li><a href="converter.html"><span class="stop" aria-hidden="true"></span>Traveler Tools</a></li>
+            <li><a href="plan.html"><span class="stop" aria-hidden="true"></span>Plan Your Visit</a></li>
+            <li><a href="contact.html" class="current" aria-current="page"><span class="stop" aria-hidden="true"></span>Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Header: Page picture with the page title on top -->
+    <header class="site-header page-header contact">
+        <div class="header-text">
+            <h1>Contact</h1>
+        </div>
+    </header>
+
+    <!-- Main: Information for this page -->
+    <main>
+
+        <!-- Section 1: Contact information -->
+        <section class="content-section">
+            <h2>Contact Me</h2>
+            <p>Have a question about visiting Boston or about this website? Send me an email at <a href="mailto:dinh.an@northeastern.edu?subject=Question%20about%20My%20Boston">dinh.an@northeastern.edu</a> or use the form below.</p>
+            <p>For official visitor information, you can also contact <a href="https://www.meetboston.com/" target="_blank" rel="noopener">Meet Boston</a>, the city's visitor bureau.</p>
+        </section>
+
+        <!-- Section 2: Contact form (checked by scripts/contact.js) -->
+        <section class="content-section">
+            <h2>Send a Message</h2>
+            <form id="contact-form" class="plan-form" novalidate>
+                <label for="c-name">Name *</label>
+                <input type="text" id="c-name" name="c-name" autocomplete="name">
+                <span class="error" id="c-name-error"></span>
+
+                <label for="c-email">Email *</label>
+                <input type="email" id="c-email" name="c-email" autocomplete="email">
+                <span class="error" id="c-email-error"></span>
+
+                <label for="c-topic">Topic *</label>
+                <select id="c-topic" name="c-topic">
+                    <option value="">-- Choose a topic --</option>
+                    <option value="trip">Planning a trip</option>
+                    <option value="site">Question about this website</option>
+                    <option value="other">Something else</option>
+                </select>
+                <span class="error" id="c-topic-error"></span>
+
+                <label for="c-message">Message *</label>
+                <textarea id="c-message" name="c-message" rows="5" maxlength="500"></textarea>
+                <span class="error" id="c-message-error"></span>
+                <span id="char-count" class="small-note">0 / 500 characters</span>
+
+                <button type="submit">Send Message</button>
+            </form>
+            <div id="contact-result" class="result-box" aria-live="polite"></div>
+        </section>
+
+        <!-- Section 3: Google Map of the Freedom Trail start -->
+        <section class="content-section">
+            <h2>Start Here: Boston Common Visitor Center</h2>
+            <p>The Freedom Trail starts at the Boston Common Visitor Center, 139 Tremont Street.</p>
+            <iframe class="map" title="Map of the Boston Common Visitor Center" src="https://www.google.com/maps?q=139+Tremont+St,+Boston,+MA&amp;output=embed"></iframe>
+        </section>
+
+    </main>
+
+    <!-- Footer: Student name, class, email, and photo credits -->
+    <footer>
+        <p>My Boston was made by Anh Dinh for ITC 2400, Fall 2026.</p>
+        <p>
+            <a href="mailto:dinh.an@northeastern.edu">dinh.an@northeastern.edu</a>
+            <a href="credits.html">Photo credits</a>
+        </p>
+    </footer>
+
+    <!-- JavaScript: nav.js -->
+    <script src="scripts/nav.js"></script>
+
+    <!-- JavaScript: contact.js -->
+    <script src="scripts/contact.js"></script>
+
+</body>
+</html>

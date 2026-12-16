@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Head: Page settings, title, and CSS -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Plan a day in Boston and estimate ticket costs and time.">
+    <meta name="author" content="Anh Dinh">
+    <title>Plan Your Visit | My Boston</title>
+
+    <!-- CSS: One file (collect.css) loads all of the other CSS files -->
+    <link rel="stylesheet" href="styles/collect.css">
+</head>
+
+<!--==========================================-->
+
+<body class="line-red">
+
+    <!-- Navigation Bar: Site name, menu button (phones), and links to every page -->
+    <nav class="main-nav" id="main-nav">
+        <a href="index.html" class="brand">My Boston</a>
+        <button type="button" class="menu-button" id="menu-button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+        <ul id="nav-links">
+            <li><a href="index.html"><span class="stop" aria-hidden="true"></span>Home</a></li>
+            <li><a href="about.html"><span class="stop" aria-hidden="true"></span>About Boston</a></li>
+            <li><a href="attractions.html"><span class="stop" aria-hidden="true"></span>Attractions</a></li>
+            <li><a href="funfacts.html"><span class="stop" aria-hidden="true"></span>Fun Facts</a></li>
+            <li><a href="weather.html"><span class="stop" aria-hidden="true"></span>Weather</a></li>
+            <li><a href="converter.html"><span class="stop" aria-hidden="true"></span>Traveler Tools</a></li>
+            <li><a href="plan.html" class="current" aria-current="page"><span class="stop" aria-hidden="true"></span>Plan Your Visit</a></li>
+            <li><a href="contact.html"><span class="stop" aria-hidden="true"></span>Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Header: Page picture with the page title on top -->
+    <header class="site-header page-header plan">
+        <div class="header-text">
+            <h1>Plan Your Visit</h1>
+        </div>
+    </header>
+
+    <!-- Main: Information for this page -->
+    <main>
+
+        <!-- Section 1: Trip planner form (checked by scripts/plan.js) -->
+        <section class="content-section">
+            <h2>Plan Your Day in Boston</h2>
+            <p>Pick the places you want to visit. The planner checks your answers and estimates your ticket cost and how long your day will take. Child prices use the youth price for each place (ages and prices are on the <a href="attractions.html">Attractions</a> page).</p>
+
+            <form id="plan-form" class="plan-form" novalidate>
+
+                <!-- Group 1: Visitor information -->
+                <fieldset>
+                    <legend>1. Your Information</legend>
+                    <label for="full-name">Full name *</label>
+                    <input type="text" id="full-name" name="full-name" autocomplete="name">
+                    <span class="error" id="name-error"></span>
+
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" autocomplete="email">
+                    <span class="error" id="email-error"></span>
+
+                    <label for="visit-date">Visit date *</label>
+                    <input type="date" id="visit-date" name="visit-date">
+                    <span class="error" id="date-error"></span>
+                </fieldset>
+
+                <!-- Group 2: Group size -->
+                <fieldset>
+                    <legend>2. Your Group</legend>
+                    <label for="adults">Adults (18+) *</label>
+                    <input type="number" id="adults" name="adults" min="1" max="20" value="1">
+                    <span class="error" id="adults-error"></span>
+
+                    <label for="children">Children (under 18)</label>
+                    <input type="number" id="children" name="children" min="0" max="20" value="0">
+                    <span class="error" id="children-error"></span>
+                </fieldset>
+
+                <!-- Group 3: Places -->
+                <fieldset>
+                    <legend>3. Places to Visit *</legend>
+                    <label class="check-row">
+                        <input type="checkbox" name="places" value="mfa" data-name="Museum of Fine Arts" data-adult="30" data-child="14" data-hours="3">
+                        Museum of Fine Arts <span class="price-tag">(adult $30.00 / child $14.00, about 3 hr)</span>
+                    </label>
+                    <label class="check-row">
+                        <input type="checkbox" name="places" value="aquarium" data-name="New England Aquarium" data-adult="39.95" data-child="30.95" data-hours="2.5">
+                        New England Aquarium <span class="price-tag">(adult $39.95 / child $30.95, about 2.5 hr)</span>
+                    </label>
+                    <label class="check-row">
+                        <input type="checkbox" name="places" value="fenway" data-name="Fenway Park Tour" data-adult="30" data-child="21" data-hours="1">
+                        Fenway Park Tour <span class="price-tag">(adult $30.00 / child $21.00, about 1 hr)</span>
+                    </label>
+                    <label class="check-row">
+                        <input type="checkbox" name="places" value="revere" data-name="Paul Revere House" data-adult="6" data-child="1" data-hours="0.75">
+                        Paul Revere House <span class="price-tag">(adult $6.00 / child $1.00, about 0.75 hr)</span>
+                    </label>
+                    <label class="check-row">
+                        <input type="checkbox" name="places" value="constitution" data-name="USS Constitution Museum (suggested)" data-adult="15" data-child="0" data-hours="1.5">
+                        USS Constitution Museum (suggested) <span class="price-tag">(adult $15.00 / child $0.00, about 1.5 hr)</span>
+                    </label>
+                    <label class="check-row">
+                        <input type="checkbox" name="places" value="freedom" data-name="Freedom Trail walk" data-adult="0" data-child="0" data-hours="2.5">
+                        Freedom Trail walk <span class="price-tag">(adult $0.00 / child $0.00, about 2.5 hr)</span>
+                    </label>
+                    <span class="error" id="places-error"></span>
+                </fieldset>
+
+                <!-- Group 4: Start time -->
+                <fieldset>
+                    <legend>4. Start Time</legend>
+                    <label for="start-time">What time will you start? *</label>
+                    <select id="start-time" name="start-time">
+                        <option value="">-- Choose a time --</option>
+                        <option value="8">8:00 AM</option>
+                        <option value="9">9:00 AM</option>
+                        <option value="10">10:00 AM</option>
+                        <option value="11">11:00 AM</option>
+                        <option value="12">12:00 PM</option>
+                    </select>
+                    <span class="error" id="time-error"></span>
+                </fieldset>
+
+                <button type="submit">Plan My Day</button>
+                <button type="reset" class="reset-button">Start Over</button>
+            </form>
+
+            <!-- Results: Filled in by JavaScript with innerHTML -->
+            <div id="plan-result" class="result-box" aria-live="polite"></div>
+        </section>
+
+    </main>
+
+    <!-- Footer: Student name, class, email, and photo credits -->
+    <footer>
+        <p>My Boston was made by Anh Dinh for ITC 2400, Fall 2026.</p>
+        <p>
+            <a href="mailto:dinh.an@northeastern.edu">dinh.an@northeastern.edu</a>
+            <a href="credits.html">Photo credits</a>
+        </p>
+    </footer>
+
+    <!-- JavaScript: nav.js -->
+    <script src="scripts/nav.js"></script>
+
+    <!-- JavaScript: plan.js -->
+    <script src="scripts/plan.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Head: Page settings, title, and CSS -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Convert pounds to kilograms for luggage when traveling to Boston.">
+    <meta name="author" content="Anh Dinh">
+    <title>Traveler Tools | My Boston</title>
+
+    <!-- CSS: One file (collect.css) loads all of the other CSS files -->
+    <link rel="stylesheet" href="styles/collect.css">
+</head>
+
+<!--==========================================-->
+
+<body class="line-orange">
+
+    <!-- Navigation Bar: Site name, menu button (phones), and links to every page -->
+    <nav class="main-nav" id="main-nav">
+        <a href="index.html" class="brand">My Boston</a>
+        <button type="button" class="menu-button" id="menu-button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+        <ul id="nav-links">
+            <li><a href="index.html"><span class="stop" aria-hidden="true"></span>Home</a></li>
+            <li><a href="about.html"><span class="stop" aria-hidden="true"></span>About Boston</a></li>
+            <li><a href="attractions.html"><span class="stop" aria-hidden="true"></span>Attractions</a></li>
+            <li><a href="funfacts.html"><span class="stop" aria-hidden="true"></span>Fun Facts</a></li>
+            <li><a href="weather.html"><span class="stop" aria-hidden="true"></span>Weather</a></li>
+            <li><a href="converter.html" class="current" aria-current="page"><span class="stop" aria-hidden="true"></span>Traveler Tools</a></li>
+            <li><a href="plan.html"><span class="stop" aria-hidden="true"></span>Plan Your Visit</a></li>
+            <li><a href="contact.html"><span class="stop" aria-hidden="true"></span>Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Header: Page picture with the page title on top -->
+    <header class="site-header page-header converter">
+        <div class="header-text">
+            <h1>Traveler Tools</h1>
+        </div>
+    </header>
+
+    <!-- Main: Information for this page -->
+    <main>
+
+        <!-- Section 1: Pounds to kilograms table (made with JavaScript) -->
+        <section class="content-section">
+            <h2>Luggage Weight: Pounds to Kilograms</h2>
+            <p>Most airlines flying from Logan Airport list bag limits in pounds (often 50 lb for a checked bag). Use this table to convert your luggage weight to kilograms.</p>
+            <div id="weights"></div>
+        </section>
+
+        <!-- Section 2: Quick converter (type a number) -->
+        <section class="content-section">
+            <h2>Quick Converter</h2>
+            <form id="convert-form" class="small-form" novalidate>
+                <label for="pounds">Weight in pounds:</label>
+                <input type="number" id="pounds" min="0" max="1000" step="0.1" placeholder="50">
+                <button type="submit">Convert</button>
+            </form>
+            <p id="convert-result" class="result-box" aria-live="polite"></p>
+        </section>
+
+    </main>
+
+    <!-- Footer: Student name, class, email, and photo credits -->
+    <footer>
+        <p>My Boston was made by Anh Dinh for ITC 2400, Fall 2026.</p>
+        <p>
+            <a href="mailto:dinh.an@northeastern.edu">dinh.an@northeastern.edu</a>
+            <a href="credits.html">Photo credits</a>
+        </p>
+    </footer>
+
+    <!-- JavaScript: nav.js -->
+    <script src="scripts/nav.js"></script>
+
+    <!-- JavaScript: converter.js -->
+    <script src="scripts/converter.js"></script>
+
+</body>
+</html>

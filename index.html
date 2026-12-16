@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Head: Page settings, title, and CSS -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A visitor's guide to Boston: attractions, hours, prices, fun facts, and trip planning.">
+    <meta name="author" content="Anh Dinh">
+    <title>Home | My Boston</title>
+
+    <!-- CSS: One file (collect.css) loads all of the other CSS files -->
+    <link rel="stylesheet" href="styles/collect.css">
+</head>
+
+<!--==========================================-->
+
+<body class="line-red">
+
+    <!-- Navigation Bar: Site name, menu button (phones), and links to every page -->
+    <nav class="main-nav" id="main-nav">
+        <a href="index.html" class="brand">My Boston</a>
+        <button type="button" class="menu-button" id="menu-button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+        <ul id="nav-links">
+            <li><a href="index.html" class="current" aria-current="page"><span class="stop" aria-hidden="true"></span>Home</a></li>
+            <li><a href="about.html"><span class="stop" aria-hidden="true"></span>About Boston</a></li>
+            <li><a href="attractions.html"><span class="stop" aria-hidden="true"></span>Attractions</a></li>
+            <li><a href="funfacts.html"><span class="stop" aria-hidden="true"></span>Fun Facts</a></li>
+            <li><a href="weather.html"><span class="stop" aria-hidden="true"></span>Weather</a></li>
+            <li><a href="converter.html"><span class="stop" aria-hidden="true"></span>Traveler Tools</a></li>
+            <li><a href="plan.html"><span class="stop" aria-hidden="true"></span>Plan Your Visit</a></li>
+            <li><a href="contact.html"><span class="stop" aria-hidden="true"></span>Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Header: Five pictures take turns (JavaScript slideshow in scripts/slideshow.js) -->
+    <header class="site-header hero">
+
+        <!-- Picture 1: Back Bay skyline across the Charles River -->
+        <div class="slide">
+            <img src="images/slides/slide1.jpg" alt="Back Bay skyline across the Charles River">
+        </div>
+
+        <!-- Picture 2: Footbridge over the lagoon in the Boston Public Garden -->
+        <div class="slide">
+            <img src="images/slides/slide2.jpg" alt="Footbridge over the lagoon in the Boston Public Garden">
+        </div>
+
+        <!-- Picture 3: Zakim Bridge lit up at night -->
+        <div class="slide">
+            <img src="images/slides/slide3.jpg" alt="Zakim Bridge lit up at night">
+        </div>
+
+        <!-- Picture 4: Night game at Fenway Park -->
+        <div class="slide">
+            <img src="images/slides/slide4.jpg" alt="Night game at Fenway Park">
+        </div>
+
+        <!-- Picture 5: Gold dome of the Massachusetts State House -->
+        <div class="slide">
+            <img src="images/slides/slide5.jpg" alt="Gold dome of the Massachusetts State House">
+        </div>
+
+        <!-- Header text: Site name on top of the pictures -->
+        <div class="header-text">
+            <h1>My Boston</h1>
+            <p>A visitor's guide to the city's history, museums, and neighborhoods, by Anh Dinh.</p>
+            <a href="plan.html" class="hero-button">Plan your day</a>
+        </div>
+
+    </header>
+
+    <!-- Main: Information for this page -->
+    <main>
+
+        <!-- Section 1: Welcome -->
+        <section class="content-section">
+            <h2>Welcome to Boston</h2>
+            <p>Boston is the capital of Massachusetts and one of the oldest cities in the United States. It was founded in 1630, and many of the events that led to the American Revolution happened on its streets. Today about 675,000 people live in the city (2020 Census), and millions more visit every year for its history, its colleges, its sports teams, and its food.</p>
+            <p>The best part about Boston is that it is a walking city. In one afternoon you can follow the red-brick Freedom Trail from Boston Common to the North End, eat cannoli on Hanover Street, and still make it to the waterfront for sunset. This website will help you decide where to go, what it costs, and how to plan your day.</p>
+        </section>
+
+        <!-- Section 2: Responsive background (Media Query assignment).
+             The background picture and the cursive font change on small screens. -->
+        <section class="day-night" aria-label="Boston day and night">
+            <div class="bg bg-large"></div>
+            <div class="bg bg-small"></div>
+            <div class="day-night-text">
+                <h2>Old City, New Skyline</h2>
+                <p class="script-text">From the Back Bay towers on the Charles River to the Custom House clock tower near the harbor, Boston mixes three hundred years of history with a modern skyline.</p>
+            </div>
+        </section>
+
+        <!-- Section 3: Top things to do (each picture is a link) -->
+        <section class="content-section">
+            <h2>Top Things to Do</h2>
+            <p>Click a picture to see hours, ticket prices, and tips for each place.</p>
+            <div class="card-grid">
+
+            <!-- Card: Museum of Fine Arts (image link) -->
+            <article class="card">
+                <a href="attractions.html#mfa"><img src="images/gallery/mfa.jpg" alt="Museum of Fine Arts at night"></a>
+                <div class="card-text">
+                    <h3><a href="attractions.html#mfa">Museum of Fine Arts</a></h3>
+                    <p>More than 500,000 works of art, from Egyptian mummies to Monet.</p>
+                    <span class="t-stop"><span class="dot green"></span>Museum of Fine Arts (Green Line)</span>
+                </div>
+            </article>
+
+            <!-- Card: New England Aquarium (image link) -->
+            <article class="card">
+                <a href="attractions.html#aquarium"><img src="images/gallery/aquarium.jpg" alt="Giant Ocean Tank at the New England Aquarium"></a>
+                <div class="card-text">
+                    <h3><a href="attractions.html#aquarium">New England Aquarium</a></h3>
+                    <p>Walk around a four-story ocean tank on Central Wharf.</p>
+                    <span class="t-stop"><span class="dot blue"></span>Aquarium (Blue Line)</span>
+                </div>
+            </article>
+
+            <!-- Card: Fenway Park (image link) -->
+            <article class="card">
+                <a href="attractions.html#fenway"><img src="images/gallery/fenway-park.jpg" alt="Fenway Park during a night game"></a>
+                <div class="card-text">
+                    <h3><a href="attractions.html#fenway">Fenway Park</a></h3>
+                    <p>Tour the oldest ballpark in Major League Baseball.</p>
+                    <span class="t-stop"><span class="dot green"></span>Kenmore (Green Line)</span>
+                </div>
+            </article>
+
+            <!-- Card: USS Constitution (image link) -->
+            <article class="card">
+                <a href="attractions.html#constitution"><img src="images/gallery/uss-constitution.jpg" alt="USS Constitution docked in Charlestown"></a>
+                <div class="card-text">
+                    <h3><a href="attractions.html#constitution">USS Constitution</a></h3>
+                    <p>Climb aboard the oldest commissioned warship afloat, for free.</p>
+                    <span class="t-stop"><span class="dot orange"></span><span class="dot green"></span>North Station (Green and Orange Lines)</span>
+                </div>
+            </article>
+
+            <!-- Card: Boston Public Garden (image link) -->
+            <article class="card">
+                <a href="funfacts.html"><img src="images/gallery/public-garden.jpg" alt="Lagoon bridge in the Boston Public Garden"></a>
+                <div class="card-text">
+                    <h3><a href="funfacts.html">Boston Public Garden</a></h3>
+                    <p>Ride the Swan Boats on America's first public botanical garden.</p>
+                    <span class="t-stop"><span class="dot green"></span>Arlington (Green Line)</span>
+                </div>
+            </article>
+
+            <!-- Card: Paul Revere House (image link) -->
+            <article class="card">
+                <a href="attractions.html#revere"><img src="images/gallery/paul-revere-house.jpg" alt="The Paul Revere House in the North End"></a>
+                <div class="card-text">
+                    <h3><a href="attractions.html#revere">Paul Revere House</a></h3>
+                    <p>Step inside the oldest building in downtown Boston.</p>
+                    <span class="t-stop"><span class="dot orange"></span><span class="dot green"></span>Haymarket (Green and Orange Lines)</span>
+                </div>
+            </article>
+
+            </div>
+        </section>
+
+        <!-- Section 4: Video -->
+        <section class="content-section">
+            <h2>Watch: USS Constitution Goes into Dry Dock</h2>
+            <div class="video-box">
+                <video controls preload="metadata" poster="media/video-poster.jpg" width="854" height="480">
+                    <source src="media/uss-constitution-hyperlapse.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <div>
+                    <p>"Old Ironsides" was launched in Boston in 1797. Every few decades the Navy moves the ship into the dry dock at the Charlestown Navy Yard so workers can repair her wooden hull. This sped-up video (a hyperlapse) shows the whole move in about two minutes.</p>
+                    <p>You can visit the ship and the USS Constitution Museum next to it. See the <a href="attractions.html#constitution">Attractions</a> page for hours.</p>
+                    <p class="small-note">Video: U.S. Navy / DVIDS, public domain.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer: Student name, class, email, and photo credits -->
+    <footer>
+        <p>My Boston was made by Anh Dinh for ITC 2400, Fall 2026.</p>
+        <p>
+            <a href="mailto:dinh.an@northeastern.edu">dinh.an@northeastern.edu</a>
+            <a href="credits.html">Photo credits</a>
+        </p>
+    </footer>
+
+    <!-- JavaScript: nav.js -->
+    <script src="scripts/nav.js"></script>
+
+    <!-- JavaScript: slideshow.js -->
+    <script src="scripts/slideshow.js"></script>
+
+</body>
+</html>

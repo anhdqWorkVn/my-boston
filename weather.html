@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Head: Page settings, title, and CSS -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Boston weather by season and a Fahrenheit to Celsius table.">
+    <meta name="author" content="Anh Dinh">
+    <title>Weather | My Boston</title>
+
+    <!-- CSS: One file (collect.css) loads all of the other CSS files -->
+    <link rel="stylesheet" href="styles/collect.css">
+</head>
+
+<!--==========================================-->
+
+<body class="line-silver">
+
+    <!-- Navigation Bar: Site name, menu button (phones), and links to every page -->
+    <nav class="main-nav" id="main-nav">
+        <a href="index.html" class="brand">My Boston</a>
+        <button type="button" class="menu-button" id="menu-button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+        <ul id="nav-links">
+            <li><a href="index.html"><span class="stop" aria-hidden="true"></span>Home</a></li>
+            <li><a href="about.html"><span class="stop" aria-hidden="true"></span>About Boston</a></li>
+            <li><a href="attractions.html"><span class="stop" aria-hidden="true"></span>Attractions</a></li>
+            <li><a href="funfacts.html"><span class="stop" aria-hidden="true"></span>Fun Facts</a></li>
+            <li><a href="weather.html" class="current" aria-current="page"><span class="stop" aria-hidden="true"></span>Weather</a></li>
+            <li><a href="converter.html"><span class="stop" aria-hidden="true"></span>Traveler Tools</a></li>
+            <li><a href="plan.html"><span class="stop" aria-hidden="true"></span>Plan Your Visit</a></li>
+            <li><a href="contact.html"><span class="stop" aria-hidden="true"></span>Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Header: Page picture with the page title on top -->
+    <header class="site-header page-header weather">
+        <div class="header-text">
+            <h1>Boston Weather</h1>
+        </div>
+    </header>
+
+    <!-- Main: Information for this page -->
+    <main>
+
+        <!-- Section 1: Seasons -->
+        <section class="content-section">
+            <h2>Boston Weather by Season</h2>
+            <div class="season-grid">
+                <article class="season">
+                    <h3>Winter (Dec - Feb)</h3>
+                    <p>Cold and snowy. Highs are usually in the 30s &deg;F, and Boston gets about 4 feet of snow in an average winter. Pack a warm coat, a hat, and boots.</p>
+                </article>
+                <article class="season">
+                    <h3>Spring (Mar - May)</h3>
+                    <p>Cool at first, then mild. Flowers bloom in the Public Garden in April and May, and the Boston Marathon is run in April.</p>
+                </article>
+                <article class="season">
+                    <h3>Summer (Jun - Aug)</h3>
+                    <p>Warm and sometimes humid, with highs around 80 &deg;F. This is the busiest time for tourists and the best time for the harbor islands.</p>
+                </article>
+                <article class="season">
+                    <h3>Fall (Sep - Nov)</h3>
+                    <p>Crisp, sunny days and colorful leaves in October. Many visitors think fall is the best time to walk the Freedom Trail.</p>
+                </article>
+            </div>
+            <p>For today's forecast and weather alerts, check the <a href="https://www.weather.gov/box/" target="_blank" rel="noopener">National Weather Service Boston/Norton office</a>.</p>
+        </section>
+
+        <!-- Section 2: Temperature conversion table (made with JavaScript) -->
+        <section class="content-section">
+            <h2>Fahrenheit to Celsius</h2>
+            <p>Visiting from another country? This table converts the temperatures you will see on the forecast.</p>
+            <div id="temps"></div>
+        </section>
+
+    </main>
+
+    <!-- Footer: Student name, class, email, and photo credits -->
+    <footer>
+        <p>My Boston was made by Anh Dinh for ITC 2400, Fall 2026.</p>
+        <p>
+            <a href="mailto:dinh.an@northeastern.edu">dinh.an@northeastern.edu</a>
+            <a href="credits.html">Photo credits</a>
+        </p>
+    </footer>
+
+    <!-- JavaScript: nav.js -->
+    <script src="scripts/nav.js"></script>
+
+    <!-- JavaScript: temperature.js -->
+    <script src="scripts/temperature.js"></script>
+
+</body>
+</html>

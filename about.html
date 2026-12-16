@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Head: Page settings, title, and CSS -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="History, neighborhoods, and transportation in Boston.">
+    <meta name="author" content="Anh Dinh">
+    <title>About Boston | My Boston</title>
+
+    <!-- CSS: One file (collect.css) loads all of the other CSS files -->
+    <link rel="stylesheet" href="styles/collect.css">
+</head>
+
+<!--==========================================-->
+
+<body class="line-orange">
+
+    <!-- Navigation Bar: Site name, menu button (phones), and links to every page -->
+    <nav class="main-nav" id="main-nav">
+        <a href="index.html" class="brand">My Boston</a>
+        <button type="button" class="menu-button" id="menu-button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+        <ul id="nav-links">
+            <li><a href="index.html"><span class="stop" aria-hidden="true"></span>Home</a></li>
+            <li><a href="about.html" class="current" aria-current="page"><span class="stop" aria-hidden="true"></span>About Boston</a></li>
+            <li><a href="attractions.html"><span class="stop" aria-hidden="true"></span>Attractions</a></li>
+            <li><a href="funfacts.html"><span class="stop" aria-hidden="true"></span>Fun Facts</a></li>
+            <li><a href="weather.html"><span class="stop" aria-hidden="true"></span>Weather</a></li>
+            <li><a href="converter.html"><span class="stop" aria-hidden="true"></span>Traveler Tools</a></li>
+            <li><a href="plan.html"><span class="stop" aria-hidden="true"></span>Plan Your Visit</a></li>
+            <li><a href="contact.html"><span class="stop" aria-hidden="true"></span>Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Header: Page picture with the page title on top -->
+    <header class="site-header page-header about">
+        <div class="header-text">
+            <h1>About Boston</h1>
+        </div>
+    </header>
+
+    <!-- Main: Information for this page -->
+    <main>
+
+        <!-- Section 1: History -->
+        <section class="content-section">
+            <h2>A Short History of Boston</h2>
+            <figure class="side-photo">
+                <img src="images/gallery/faneuil-hall.jpg" alt="The Great Hall inside Faneuil Hall">
+                <figcaption>The Great Hall inside Faneuil Hall, the "Cradle of Liberty"</figcaption>
+            </figure>
+            <p>Boston was founded in 1630 by Puritan settlers from England, led by John Winthrop. Because it had a deep harbor, it quickly became the busiest port in the American colonies.</p>
+            <p>In the 1760s and 1770s, Boston became the center of the fight against British taxes. Colonists gave speeches at Faneuil Hall, five people were killed in the Boston Massacre in 1770, and in 1773 protesters dumped 342 chests of British tea into the harbor during the Boston Tea Party. In April 1775, Paul Revere rode from Boston to warn that British troops were coming, and the Revolutionary War began the next day in Lexington and Concord.</p>
+            <p>In the 1800s, Boston became a leader in education, books, and medicine. It opened the first public school in America (Boston Latin School, 1635), the first large free public library, and the first subway in the country in 1897.</p>
+        </section>
+
+        <!-- Section 2: Neighborhoods -->
+        <section class="content-section">
+            <h2>Neighborhoods to Explore</h2>
+            <ul class="info-list">
+                <li><strong>Back Bay</strong> - Brownstone houses, shopping on Newbury Street, and the Boston Public Library in Copley Square.</li>
+                <li><strong>Beacon Hill</strong> - Narrow brick streets, gas street lamps, and the gold dome of the Massachusetts State House.</li>
+                <li><strong>North End</strong> - Boston's "Little Italy," with Italian bakeries on Hanover Street and the Paul Revere House.</li>
+                <li><strong>Seaport</strong> - The newest neighborhood, with harbor views, restaurants, and the Institute of Contemporary Art.</li>
+                <li><strong>Fenway-Kenmore</strong> - Home of Fenway Park, the Museum of Fine Arts, and many college students.</li>
+                <li><strong>Charlestown</strong> - The Bunker Hill Monument and the USS Constitution in the Navy Yard.</li>
+            </ul>
+        </section>
+
+        <!-- Section 3: Getting around -->
+        <section class="content-section">
+            <h2>Getting Around</h2>
+            <p>Boston is small and easy to walk. For longer trips, use the MBTA, which everyone calls "the T." The T has subway lines named by color (Red, Orange, Blue, Green, and Silver) plus buses, commuter rail, and harbor ferries. Check routes and schedules on the <a href="https://www.mbta.com/" target="_blank" rel="noopener">MBTA website</a>.</p>
+            <p>Driving downtown can be slow, and parking is expensive, so most visitors leave the car at the hotel. Logan Airport is only a few miles from downtown and is connected to the city by the Blue Line and the Silver Line.</p>
+        </section>
+
+    </main>
+
+    <!-- Footer: Student name, class, email, and photo credits -->
+    <footer>
+        <p>My Boston was made by Anh Dinh for ITC 2400, Fall 2026.</p>
+        <p>
+            <a href="mailto:dinh.an@northeastern.edu">dinh.an@northeastern.edu</a>
+            <a href="credits.html">Photo credits</a>
+        </p>
+    </footer>
+
+    <!-- JavaScript: nav.js -->
+    <script src="scripts/nav.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Head: Page settings, title, and CSS -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hours and admission prices for Boston museums and attractions.">
+    <meta name="author" content="Anh Dinh">
+    <title>Attractions | My Boston</title>
+
+    <!-- CSS: One file (collect.css) loads all of the other CSS files -->
+    <link rel="stylesheet" href="styles/collect.css">
+</head>
+
+<!--==========================================-->
+
+<body class="line-green">
+
+    <!-- Navigation Bar: Site name, menu button (phones), and links to every page -->
+    <nav class="main-nav" id="main-nav">
+        <a href="index.html" class="brand">My Boston</a>
+        <button type="button" class="menu-button" id="menu-button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+        <ul id="nav-links">
+            <li><a href="index.html"><span class="stop" aria-hidden="true"></span>Home</a></li>
+            <li><a href="about.html"><span class="stop" aria-hidden="true"></span>About Boston</a></li>
+            <li><a href="attractions.html" class="current" aria-current="page"><span class="stop" aria-hidden="true"></span>Attractions</a></li>
+            <li><a href="funfacts.html"><span class="stop" aria-hidden="true"></span>Fun Facts</a></li>
+            <li><a href="weather.html"><span class="stop" aria-hidden="true"></span>Weather</a></li>
+            <li><a href="converter.html"><span class="stop" aria-hidden="true"></span>Traveler Tools</a></li>
+            <li><a href="plan.html"><span class="stop" aria-hidden="true"></span>Plan Your Visit</a></li>
+            <li><a href="contact.html"><span class="stop" aria-hidden="true"></span>Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Header: Page picture with the page title on top -->
+    <header class="site-header page-header attractions">
+        <div class="header-text">
+            <h1>Museums and Attractions</h1>
+        </div>
+    </header>
+
+    <!-- Main: Information for this page -->
+    <main>
+
+        <!-- Section 1: Table of attractions -->
+        <section class="content-section">
+            <h2>Museums and Attractions</h2>
+            <p>Hours and prices below come from each attraction's official website (checked December 2026). Prices change, so click "Official site" before you go. Click a picture to open the attraction's website.</p>
+
+            <!-- Table: Attraction, location, hours, and admission -->
+            <div class="table-wrap">
+                <table class="attraction-table">
+                    <caption>Popular Boston Attractions</caption>
+                    <thead>
+                        <tr>
+                            <th>Photo</th>
+                            <th>Attraction</th>
+                            <th>Hours</th>
+                            <th>Admission</th>
+                            <th>Nearest T stop</th>
+                            <th>Website</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+
+                    <!-- Row: Museum of Fine Arts -->
+                    <tr id="mfa">
+                        <td><a href="https://www.mfa.org/visit" target="_blank" rel="noopener"><img src="images/gallery/mfa.jpg" alt="Museum of Fine Arts at night"></a></td>
+                        <td><strong>Museum of Fine Arts</strong><br>465 Huntington Ave</td>
+                        <td>Sun, Mon, Wed, Sat: 10 AM - 5 PM<br>Thu - Fri: 10 AM - 10 PM<br>Closed Tuesday</td>
+                        <td>Adults $30<br>Ages 7-17 $14<br>Under 7 free</td>
+                        <td><span class="t-stop"><span class="dot green"></span>Museum of Fine Arts (Green Line)</span></td>
+                        <td><a href="https://www.mfa.org/visit" target="_blank" rel="noopener">Official site</a></td>
+                    </tr>
+
+                    <!-- Row: New England Aquarium -->
+                    <tr id="aquarium">
+                        <td><a href="https://www.neaq.org/visit/tickets/" target="_blank" rel="noopener"><img src="images/gallery/aquarium.jpg" alt="Top of the Giant Ocean Tank"></a></td>
+                        <td><strong>New England Aquarium</strong><br>1 Central Wharf</td>
+                        <td>Mon - Fri: 9 AM - 5 PM<br>Sat - Sun: 9 AM - 6 PM</td>
+                        <td>Adults $39.95<br>Ages 3-11 $30.95<br>Seniors 60+ $37.95<br>Under 3 free</td>
+                        <td><span class="t-stop"><span class="dot blue"></span>Aquarium (Blue Line)</span></td>
+                        <td><a href="https://www.neaq.org/visit/tickets/" target="_blank" rel="noopener">Official site</a></td>
+                    </tr>
+
+                    <!-- Row: Fenway Park Tours -->
+                    <tr id="fenway">
+                        <td><a href="https://www.mlb.com/redsox/ballpark/tours" target="_blank" rel="noopener"><img src="images/gallery/fenway-park.jpg" alt="Fenway Park during a night game"></a></td>
+                        <td><strong>Fenway Park Tours</strong><br>4 Jersey St</td>
+                        <td>Tours every hour<br>Nov - Mar: 10 AM - 5 PM<br>Apr - Oct: 9 AM - 5 PM</td>
+                        <td>Adults $30<br>Ages 3-12 $21</td>
+                        <td><span class="t-stop"><span class="dot green"></span>Kenmore (Green Line)</span></td>
+                        <td><a href="https://www.mlb.com/redsox/ballpark/tours" target="_blank" rel="noopener">Official site</a></td>
+                    </tr>
+
+                    <!-- Row: Paul Revere House -->
+                    <tr id="revere">
+                        <td><a href="https://www.paulreverehouse.org/hours-prices/" target="_blank" rel="noopener"><img src="images/gallery/paul-revere-house.jpg" alt="The Paul Revere House"></a></td>
+                        <td><strong>Paul Revere House</strong><br>19 North Square</td>
+                        <td>Nov 1 - Apr 14: 10 AM - 4:15 PM<br>Apr 15 - Oct 31: 10 AM - 5:15 PM<br>Closed Mondays in Jan - Mar</td>
+                        <td>Adults $6<br>Seniors and college students $5.50<br>Ages 5-17 $1</td>
+                        <td><span class="t-stop"><span class="dot orange"></span><span class="dot green"></span>Haymarket (Green and Orange Lines)</span></td>
+                        <td><a href="https://www.paulreverehouse.org/hours-prices/" target="_blank" rel="noopener">Official site</a></td>
+                    </tr>
+
+                    <!-- Row: USS Constitution and Museum -->
+                    <tr id="constitution">
+                        <td><a href="https://ussconstitutionmuseum.org/plan-your-visit" target="_blank" rel="noopener"><img src="images/gallery/uss-constitution.jpg" alt="USS Constitution in the Navy Yard"></a></td>
+                        <td><strong>USS Constitution and Museum</strong><br>Charlestown Navy Yard</td>
+                        <td>Museum: daily 10 AM - 5 PM<br>Ship: Wed - Sun 10 AM - 4 PM<br>(about a 20-minute walk from North Station)</td>
+                        <td>Ship: free<br>Museum: suggested $15 per person (pay what you can)</td>
+                        <td><span class="t-stop"><span class="dot orange"></span><span class="dot green"></span>North Station (Green and Orange Lines)</span></td>
+                        <td><a href="https://ussconstitutionmuseum.org/plan-your-visit" target="_blank" rel="noopener">Official site</a></td>
+                    </tr>
+
+                    <!-- Row: Boston Public Library -->
+                    <tr id="library">
+                        <td><a href="https://www.bpl.org/visit-central-library" target="_blank" rel="noopener"><img src="images/gallery/boston-library.jpg" alt="Boston Public Library McKim Building"></a></td>
+                        <td><strong>Boston Public Library</strong><br>700 Boylston St</td>
+                        <td>Mon - Thu: 9 AM - 8 PM<br>Fri - Sat: 9 AM - 5 PM<br>Sun: 11 AM - 5 PM</td>
+                        <td>Free</td>
+                        <td><span class="t-stop"><span class="dot green"></span>Copley (Green Line)</span></td>
+                        <td><a href="https://www.bpl.org/visit-central-library" target="_blank" rel="noopener">Official site</a></td>
+                    </tr>
+
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Section 2: Free things to do -->
+        <section class="content-section">
+            <h2>Free Things to Do</h2>
+            <ul class="info-list">
+                <li><strong>Walk the Freedom Trail</strong> - Follow the red-brick line for 2.5 miles past 16 historic sites. Walking the trail is free; a few stops charge admission. Start at Park Street station (Red and Green Lines). <a href="https://www.thefreedomtrail.org/" target="_blank" rel="noopener">The Freedom Trail Foundation</a></li>
+                <li><strong>Boston Common and the Public Garden</strong> - The oldest public park in the country and the first public botanical garden, side by side downtown.</li>
+                <li><strong>Massachusetts State House</strong> - See the gold dome on Beacon Hill from the Boston Common.</li>
+                <li><strong>Boston Public Library</strong> - Visit the McKim Building's Bates Hall reading room and the courtyard.</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <!-- Footer: Student name, class, email, and photo credits -->
+    <footer>
+        <p>My Boston was made by Anh Dinh for ITC 2400, Fall 2026.</p>
+        <p>
+            <a href="mailto:dinh.an@northeastern.edu">dinh.an@northeastern.edu</a>
+            <a href="credits.html">Photo credits</a>
+        </p>
+    </footer>
+
+    <!-- JavaScript: nav.js -->
+    <script src="scripts/nav.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Head: Page settings, title, and CSS -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Fun facts about Boston history, sports, and landmarks.">
+    <meta name="author" content="Anh Dinh">
+    <title>Fun Facts | My Boston</title>
+
+    <!-- CSS: One file (collect.css) loads all of the other CSS files -->
+    <link rel="stylesheet" href="styles/collect.css">
+</head>
+
+<!--==========================================-->
+
+<body class="line-blue">
+
+    <!-- Navigation Bar: Site name, menu button (phones), and links to every page -->
+    <nav class="main-nav" id="main-nav">
+        <a href="index.html" class="brand">My Boston</a>
+        <button type="button" class="menu-button" id="menu-button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+        <ul id="nav-links">
+            <li><a href="index.html"><span class="stop" aria-hidden="true"></span>Home</a></li>
+            <li><a href="about.html"><span class="stop" aria-hidden="true"></span>About Boston</a></li>
+            <li><a href="attractions.html"><span class="stop" aria-hidden="true"></span>Attractions</a></li>
+            <li><a href="funfacts.html" class="current" aria-current="page"><span class="stop" aria-hidden="true"></span>Fun Facts</a></li>
+            <li><a href="weather.html"><span class="stop" aria-hidden="true"></span>Weather</a></li>
+            <li><a href="converter.html"><span class="stop" aria-hidden="true"></span>Traveler Tools</a></li>
+            <li><a href="plan.html"><span class="stop" aria-hidden="true"></span>Plan Your Visit</a></li>
+            <li><a href="contact.html"><span class="stop" aria-hidden="true"></span>Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Header: Page picture with the page title on top -->
+    <header class="site-header page-header funfacts">
+        <div class="header-text">
+            <h1>Boston Fun Facts</h1>
+        </div>
+    </header>
+
+    <!-- Main: Information for this page -->
+    <main>
+
+        <!-- Section 1: Fun facts list -->
+        <section class="content-section">
+            <h2>Boston Fun Facts</h2>
+            <p>Here are some facts that will make your walk around the city more interesting.</p>
+
+            <!-- Ordered list: Seven facts with an explanation for each -->
+            <ol class="fact-list">
+                <li><strong>Boston Common was established in 1634,</strong> which makes it the oldest public park in the United States. Before it was a park, the town used it as a cow pasture and as a training field for soldiers.</li>
+                <li><strong>The first Boston Marathon was held in 1897,</strong> when only 15 runners started the race. Today it is the oldest yearly marathon in the world, and about 30,000 runners race every April on Patriots' Day.</li>
+                <li><strong>Fenway Park opened in 1912,</strong> and it is now the oldest ballpark in Major League Baseball. Its famous left-field wall, the "Green Monster," is 37 feet tall.</li>
+                <li><strong>The Freedom Trail is 2.5 miles long</strong> and links 16 historic sites, including Faneuil Hall, the Old North Church, and the USS Constitution. You can follow a line of red bricks in the sidewalk the whole way.</li>
+                <li><strong>Boston is home to more than 35 colleges and universities,</strong> such as Northeastern University, Boston University, Boston College, and Berklee College of Music, and Harvard and MIT are just across the river in Cambridge.</li>
+                <li><strong>America's first subway opened in Boston in 1897.</strong> The Tremont Street Subway is still used today by the Green Line.</li>
+                <li><strong>The State House dome is covered in 23-karat gold leaf.</strong> It was painted gray during World War II so it would not shine during possible air raids at night.</li>
+            </ol>
+        </section>
+
+        <!-- Section 2: Photo gallery (flexbox) -->
+        <section class="content-section">
+            <h2>Boston Photo Gallery</h2>
+            <p>Move your mouse over a picture to zoom in.</p>
+            <div class="photo-gallery">
+                <figure>
+                    <div class="zoom-box"><img src="images/gallery/public-garden.jpg" alt="Lagoon bridge in the Boston Public Garden"></div>
+                    <figcaption>Boston Public Garden</figcaption>
+                </figure>
+                <figure>
+                    <div class="zoom-box"><img src="images/gallery/state-house.jpg" alt="Gold dome of the Massachusetts State House"></div>
+                    <figcaption>Massachusetts State House</figcaption>
+                </figure>
+                <figure>
+                    <div class="zoom-box"><img src="images/gallery/fenway-park.jpg" alt="Fenway Park during a night game"></div>
+                    <figcaption>Fenway Park</figcaption>
+                </figure>
+                <figure>
+                    <div class="zoom-box"><img src="images/gallery/boston-library.jpg" alt="McKim Building of the Boston Public Library"></div>
+                    <figcaption>Boston Public Library</figcaption>
+                </figure>
+                <figure>
+                    <div class="zoom-box"><img src="images/gallery/zakim-bridge.jpg" alt="Zakim Bridge lit up at night"></div>
+                    <figcaption>Zakim Bridge</figcaption>
+                </figure>
+                <figure>
+                    <div class="zoom-box"><img src="images/gallery/custom-house.jpg" alt="Custom House Tower behind the Rose Kennedy Greenway"></div>
+                    <figcaption>Custom House Tower</figcaption>
+                </figure>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer: Student name, class, email, and photo credits -->
+    <footer>
+        <p>My Boston was made by Anh Dinh for ITC 2400, Fall 2026.</p>
+        <p>
+            <a href="mailto:dinh.an@northeastern.edu">dinh.an@northeastern.edu</a>
+            <a href="credits.html">Photo credits</a>
+        </p>
+    </footer>
+
+    <!-- JavaScript: nav.js -->
+    <script src="scripts/nav.js"></script>
+
+</body>
+</html>
