@@ -1,0 +1,30 @@
+W3C VALIDATION RESULTS - MY BOSTON SIGNATURE PROJECT
+Anh Dinh - ITC 2400 - Fall 2026
+
+Checker: Nu Html Checker (the same checker used at https://validator.w3.org/nu/)
+Date: 2026-12-11
+
+Files checked:
+  about.html
+  attractions.html
+  contact.html
+  converter.html
+  credits.html
+  funfacts.html
+  index.html
+  plan.html
+  styles/collect.css
+  styles/form.css
+  styles/gallery.css
+  styles/main.css
+  styles/nav.css
+  styles/responsive.css
+  styles/section.css
+  styles/slide.css
+  styles/table.css
+  weather.html
+
+Result: 0 errors.
+
+Info messages (not errors):
+  "plan.html":63.21-63.73: info warning: The "date" input type is not supported in all browsers. Please be sure to test, and consider using a polyfill.

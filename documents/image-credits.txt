@@ -1,0 +1,82 @@
+IMAGE AND VIDEO CREDITS - MY BOSTON (ITC 2400 Signature Project, Anh Dinh)
+
+All images and the video come from Wikimedia Commons. Each one is Creative Commons licensed or public domain.
+Images were resized and cropped for the website. The same list is shown on credits.html.
+
+slides/slide1.jpg, background-large.jpg
+    Original: Boston's Back Bay from the Longfellow Bridge.jpg
+    Author: Pablo Valerio
+    License: CC BY 3.0 https://creativecommons.org/licenses/by/3.0
+    Source: https://commons.wikimedia.org/wiki/File:Boston%27s_Back_Bay_from_the_Longfellow_Bridge.jpg
+
+background-small.jpg, gallery/custom-house.jpg
+    Original: Custom House Tower from Rose Kennedy Greenway.jpg
+    Author: Fletcher6
+    License: CC BY 3.0 https://creativecommons.org/licenses/by/3.0
+    Source: https://commons.wikimedia.org/wiki/File:Custom_House_Tower_from_Rose_Kennedy_Greenway.jpg
+
+slides/slide2.jpg, gallery/public-garden.jpg
+    Original: Boston Public Garden May 2018 003.jpg
+    Author: King of Hearts
+    License: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+    Source: https://commons.wikimedia.org/wiki/File:Boston_Public_Garden_May_2018_003.jpg
+
+slides/slide4.jpg, gallery/fenway-park.jpg
+    Original: Fenway Park game.jpg
+    Author: James
+    License: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+    Source: https://commons.wikimedia.org/wiki/File:Fenway_Park_game.jpg
+
+images/gallery/boston-library.jpg
+    Original: Boston Public Library, McKim Building (2019).jpg
+    Author: Lëa-Kim Châteauneuf
+    License: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+    Source: https://commons.wikimedia.org/wiki/File:Boston_Public_Library,_McKim_Building_(2019).jpg
+
+slides/slide5.jpg, gallery/state-house.jpg
+    Original: Massachusetts State House 2022.jpg
+    Author: Hunter Bloor
+    License: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+    Source: https://commons.wikimedia.org/wiki/File:Massachusetts_State_House_2022.jpg
+
+slides/slide3.jpg, gallery/zakim-bridge.jpg
+    Original: Boston, Zakim Bridge, New Lighting, December 2012 (8291373895).jpg
+    Author: MassDOT
+    License: Public domain 
+    Source: https://commons.wikimedia.org/wiki/File:Boston,_Zakim_Bridge,_New_Lighting,_December_2012_(8291373895).jpg
+
+images/gallery/faneuil-hall.jpg
+    Original: Faneuil Hall Mar 2025 21.jpg
+    Author: Epicgenius
+    License: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+    Source: https://commons.wikimedia.org/wiki/File:Faneuil_Hall_Mar_2025_21.jpg
+
+images/gallery/mfa.jpg
+    Original: Museum of Fine Arts Boston, Huntington Ave entrance at night.jpg
+    Author: Kenneth C. Zirkel
+    License: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+    Source: https://commons.wikimedia.org/wiki/File:Museum_of_Fine_Arts_Boston,_Huntington_Ave_entrance_at_night.jpg
+
+images/gallery/aquarium.jpg
+    Original: Top of Giant Ocean Tank at New England Aquarium Oct 2024 1.jpg
+    Author: 4300streetcar
+    License: CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+    Source: https://commons.wikimedia.org/wiki/File:Top_of_Giant_Ocean_Tank_at_New_England_Aquarium_Oct_2024_1.jpg
+
+images/gallery/uss-constitution.jpg
+    Original: USS Constitution, Boston, 2024-12-15 (54208864939).jpg
+    Author: Charles & Maggie Boyer
+    License: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+    Source: https://commons.wikimedia.org/wiki/File:USS_Constitution,_Boston,_2024-12-15_(54208864939).jpg
+
+images/gallery/paul-revere-house.jpg
+    Original: The Paul Revere House (14bd537b-1aa5-4656-99a8-ffbc052e8ca7).JPG
+    Author: NPS Photo
+    License: Public domain 
+    Source: https://commons.wikimedia.org/wiki/File:The_Paul_Revere_House_(14bd537b-1aa5-4656-99a8-ffbc052e8ca7).JPG
+
+media/uss-constitution-hyperlapse.mp4
+    Original: Hyperlapse of the USS Constitution Entering Dry Dock.webm
+    Author: www.dvidshub.net
+    License: Public domain 
+    Source: https://commons.wikimedia.org/wiki/File:Hyperlapse_of_the_USS_Constitution_Entering_Dry_Dock.webm

@@ -1,0 +1,40 @@
+AI PROMPTS - MY BOSTON SIGNATURE PROJECT
+Anh Dinh - ITC 2400 - Fall 2026
+
+AI tool used: Claude (Anthropic). I also used ChatGPT and Claude earlier for the
+mid-term version of My Boston (see that project's AI_PROMPTS.txt).
+
+These are simple English paraphrases of what I asked. They are not an exact copy of the chat.
+
+Planning
+- Read the signature project rubric and tell me what my site needs.
+- Look at my mid-term "My Boston" site and my professor's comments, and make the site better.
+- Look at my professor's class example (class_of_101526) and my old assignments, and write the code the same way.
+
+Content
+- Add real hours and ticket prices to the attractions table, using each attraction's official website.
+- Make the fun facts longer so each fact explains why it is interesting.
+- Write more about Boston's history, neighborhoods, and how to get around.
+
+Images and video
+- Find Boston photos and a video on Wikimedia Commons that are Creative Commons or public domain.
+- Resize the photos so the five header slideshow pictures are the same size.
+- Make a credits page and a credits file with the author and license of every picture.
+
+HTML and CSS
+- Use semantic tags (header, nav, main, section, article, figure, footer) and add comments.
+- Keep all CSS in the styles folder and load it through collect.css.
+- Put all media queries in responsive.css with one @media for each screen size (1024px, 768px, 480px).
+- Add my Media Query assignment (background picture and cursive font change on small screens) to the home page.
+- Use flexbox and grid for the gallery, cards, seasons, and video.
+
+JavaScript
+- Use the class slideshow code (startHeaderShow) for the home page header.
+- Fix the class temperature table code so it is correct and add nth-child colors and a zoom hover.
+- Make a pounds to kilograms table and a quick converter for luggage.
+- Make a trip planner form that checks every box, shows error messages, and calculates ticket cost and finish time with innerHTML.
+- Make a contact form with validation and a character counter.
+
+Testing
+- Run every page through the W3C validator and fix the errors.
+- Test the site at desktop, tablet, and phone sizes.
