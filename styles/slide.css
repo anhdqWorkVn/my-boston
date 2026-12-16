@@ -1,0 +1,43 @@
+/* Slideshow: Pictures in the home page header (scripts/slideshow.js) */
+
+/* Each slide fills the whole header and is invisible until it is active */
+.slide
+{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 1.6s ease-in-out;
+}
+
+.slide img
+{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;    /* prevents distortion */
+}
+
+/* The active slide fades in and slowly zooms (Ken Burns effect) */
+.slide.active
+{
+    opacity: 1;
+}
+
+.slide.active img
+{
+    animation: slowZoom 7s ease-out both;
+}
+
+@keyframes slowZoom
+{
+    from
+    {
+        transform: scale(1);
+    }
+    to
+    {
+        transform: scale(1.08);
+    }
+}

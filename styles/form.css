@@ -1,0 +1,213 @@
+/* Forms: Trip planner, contact form, and quick converter */
+.plan-form
+{
+    max-width: 680px;
+}
+
+fieldset
+{
+    border: 0;
+    border-left: 8px solid var(--line);
+    background-color: var(--rail);
+    border-radius: 4px;
+    margin: 0 0 18px;
+    padding: 20px 24px 10px;
+}
+
+legend
+{
+    float: left;
+    width: 100%;
+    padding: 0;
+    margin-bottom: 6px;
+    font-family: "Archivo", Helvetica, Arial, sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--ink);
+}
+
+label
+{
+    display: block;
+    font-weight: 600;
+    font-size: 16px;
+    margin-top: 12px;
+    clear: both;
+}
+
+input,
+select,
+textarea
+{
+    width: 100%;
+    box-sizing: border-box;
+    padding: 11px 12px;
+    margin-top: 5px;
+    font-family: inherit;
+    font-size: 16px;
+    color: var(--ink);
+    background-color: #ffffff;
+    border: 2px solid #d6dce1;
+    border-radius: 4px;
+    transition: border-color 0.25s, background-color 0.25s;
+}
+
+/* Focus: Show which box the user is typing in */
+input:focus,
+select:focus,
+textarea:focus
+{
+    border-color: var(--ink);
+    background-color: white;
+    outline: none;
+}
+
+/* Checkboxes: one per line */
+.check-row
+{
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    font-weight: 400;
+    margin-top: 10px;
+}
+
+.check-row input
+{
+    width: auto;
+    margin: 0;
+    accent-color: var(--ink);
+}
+
+.price-tag
+{
+    font-size: 14px;
+    color: var(--muted);
+}
+
+/* Bad answer: red border (added by JavaScript) */
+.invalid
+{
+    border-color: var(--red);
+    background-color: #fdecea;
+}
+
+/* Error messages */
+.error
+{
+    display: block;
+    color: #b3241a;
+    font-size: 14px;
+    min-height: 20px;
+}
+
+button
+{
+    background-color: var(--ink);
+    color: white;
+    border: none;
+    border-radius: 40px;
+    padding: 12px 26px;
+    margin: 8px 8px 0 0;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s, box-shadow 0.3s;
+}
+
+button:hover
+{
+    background-color: #000000;
+    box-shadow: 0 0 0 4px var(--line);
+    transform: translateY(-2px);
+}
+
+.reset-button
+{
+    background-color: transparent;
+    color: var(--ink);
+    border: 2px solid var(--ink);
+}
+
+.reset-button:hover
+{
+    background-color: var(--ink);
+    color: white;
+}
+
+/* Small one-line form (quick converter) */
+.small-form
+{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+}
+
+.small-form label
+{
+    margin: 0;
+    clear: none;
+}
+
+.small-form input
+{
+    width: 160px;
+    margin: 0;
+}
+
+.small-form button
+{
+    margin: 0;
+}
+
+/* Results box (filled by JavaScript) */
+.result-box
+{
+    max-width: 680px;
+    margin-top: 22px;
+}
+
+.result-box:empty
+{
+    display: none;
+}
+
+.result-good,
+.result-bad
+{
+    padding: 16px 20px;
+    background-color: var(--rail);
+    animation: popIn 0.4s ease-out;
+}
+
+.result-good
+{
+    border-left: 6px solid var(--green);
+}
+
+.result-bad
+{
+    border-left: 6px solid var(--red);
+}
+
+.result-good h3
+{
+    margin-top: 0;
+}
+
+/* The result slides in when it appears (answers the user's click) */
+@keyframes popIn
+{
+    from
+    {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+    to
+    {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

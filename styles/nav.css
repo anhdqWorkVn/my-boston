@@ -1,0 +1,127 @@
+/* Navigation Bar: The links sit on a subway line, and each page is a station */
+.main-nav
+{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 20;
+    height: 84px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+    background-color: white;
+    border-bottom: 1px solid #e1e4e6;
+    transition: box-shadow 0.3s;
+}
+
+.main-nav.scrolled
+{
+    box-shadow: 0 4px 14px rgba(28, 28, 28, 0.12);
+}
+
+/* Site name */
+.brand
+{
+    font-size: 26px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    text-decoration: none;
+}
+
+.brand:link,
+.brand:visited
+{
+    color: var(--ink);
+}
+
+/* The line: a thick colored bar behind the station dots */
+.main-nav ul
+{
+    position: relative;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 0;
+}
+
+.main-nav ul::before
+{
+    content: "";
+    position: absolute;
+    left: 30px;
+    right: 30px;
+    top: 15px;
+    height: 8px;
+    border-radius: 4px;
+    background-color: var(--line);
+}
+
+/* Each station: dot on the line, name under it */
+.main-nav ul a
+{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    min-width: 60px;
+    padding: 4px 8px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.main-nav ul a:link,
+.main-nav ul a:visited
+{
+    color: var(--ink);
+}
+
+.stop
+{
+    width: 22px;
+    height: 22px;
+    box-sizing: border-box;
+    border-radius: 50%;
+    background-color: white;
+    border: 4px solid var(--ink);
+    transition: transform 0.25s, background-color 0.25s;
+}
+
+/* Hover Effect: the station grows */
+.main-nav ul a:hover .stop
+{
+    transform: scale(1.3);
+    background-color: var(--line);
+}
+
+/* Current page: filled station and bold name */
+.main-nav ul a.current
+{
+    font-weight: 800;
+}
+
+.main-nav ul a.current .stop
+{
+    background-color: var(--ink);
+    transform: scale(1.2);
+}
+
+/* Menu button: hidden on big screens (shown in responsive.css) */
+.menu-button
+{
+    display: none;
+    background-color: var(--ink);
+    border: 0;
+    border-radius: 20px;
+    color: white;
+    padding: 8px 18px;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}

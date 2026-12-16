@@ -1,0 +1,17 @@
+/* Collect: Load all CSS files in one place */
+
+/* Google Fonts:
+   Archivo (a plain, strong sans-serif like the signs in T stations),
+   Pinyon Script and Dancing Script are the two cursive fonts for the Media Query section */
+@import url("https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Dancing+Script:wght@600&family=Pinyon+Script&display=swap");
+
+@import url("main.css");
+@import url("nav.css");
+@import url("slide.css");
+@import url("section.css");
+@import url("table.css");
+@import url("gallery.css");
+@import url("form.css");
+
+/* Responsive: All screen-size media queries are in one file (one @media per screen size) */
+@import url("responsive.css");

@@ -1,0 +1,270 @@
+/* Main area: A vertical line in the page's color, with a station dot at each heading */
+main
+{
+    position: relative;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 30px 40px 0 92px;
+}
+
+main::before
+{
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 46px;
+    width: 10px;
+    border-radius: 0 0 5px 5px;
+    background-color: var(--line);
+}
+
+/* Section: Space between each part of the page */
+.content-section
+{
+    position: relative;
+    padding: 44px 0 16px;
+}
+
+.content-section h2
+{
+    position: relative;
+    margin: 0 0 18px;
+    font-size: 38px;
+}
+
+/* Station dot next to each heading */
+.content-section h2::before
+{
+    content: "";
+    position: absolute;
+    left: -61px;
+    top: 4px;
+    width: 30px;
+    height: 30px;
+    box-sizing: border-box;
+    border-radius: 50%;
+    background-color: white;
+    border: 6px solid var(--ink);
+}
+
+.content-section p,
+.info-list,
+.fact-list
+{
+    max-width: 720px;
+}
+
+.content-section h3
+{
+    font-size: 22px;
+}
+
+.info-list li,
+.fact-list li
+{
+    margin-bottom: 14px;
+}
+
+/* Fun facts: big numbers like a route list */
+.fact-list
+{
+    list-style: none;
+    counter-reset: fact;
+    padding: 0;
+}
+
+.fact-list li
+{
+    counter-increment: fact;
+    position: relative;
+    padding-left: 54px;
+}
+
+.fact-list li::before
+{
+    content: counter(fact);
+    position: absolute;
+    left: 0;
+    top: 2px;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: var(--line);
+    color: white;
+    font-weight: 800;
+    text-align: center;
+    line-height: 36px;
+}
+
+/* Picture on the side of the text (float) */
+.side-photo
+{
+    float: right;
+    width: 40%;
+    margin: 0 0 18px 30px;
+}
+
+.side-photo img
+{
+    width: 100%;
+    border-radius: 4px;
+}
+
+.content-section::after
+{
+    content: "";
+    display: block;
+    clear: both;
+}
+
+figcaption
+{
+    font-size: 15px;
+    color: var(--muted);
+    padding-top: 8px;
+}
+
+/* ===== Responsive background section (Media Query assignment) =====
+   Two picture layers sit on top of each other. The 768px media query in
+   responsive.css swaps their opacity, and the transition makes them fade. */
+.day-night
+{
+    position: relative;
+    min-height: 480px;
+    margin: 44px 0;
+    border-radius: 4px;
+    overflow: hidden;
+    display: flex;
+    align-items: flex-end;
+}
+
+.bg
+{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;            /* fill without distortion */
+    background-position: center;
+    transition: opacity 1.5s ease-in-out;
+}
+
+.bg-large
+{
+    background-image: url("../images/background-large.jpg");
+    opacity: 1;
+}
+
+.bg-small
+{
+    background-image: url("../images/background-small.jpg");
+    opacity: 0;
+}
+
+/* Text box: black sign on big screens */
+.day-night-text
+{
+    position: relative;
+    max-width: 640px;
+    margin: 30px;
+    padding: 22px 28px;
+    background-color: rgba(28, 28, 28, 0.88);
+    border-top: 10px solid var(--orange);
+    color: white;
+    transition: background-color 1.5s, color 1.5s, border-color 1.5s;
+}
+
+.day-night-text h2
+{
+    margin: 0 0 6px;
+    font-size: 28px;
+    color: white;
+}
+
+/* Cursive font 1 (large screens) */
+.script-text
+{
+    margin: 0;
+    font-family: "Pinyon Script", cursive;
+    font-size: 34px;
+    line-height: 1.35;
+    animation: fontFadeLarge 1.5s;
+}
+
+/* font-family can't transition, so the text fades in with the new font.
+   Two names make the fade play again when the media query switches. */
+@keyframes fontFadeLarge
+{
+    from { opacity: 0; }
+    to   { opacity: 1; }
+}
+
+@keyframes fontFadeSmall
+{
+    from { opacity: 0; }
+    to   { opacity: 1; }
+}
+
+/* Video next to text (grid) */
+.video-box
+{
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    gap: 30px;
+    align-items: start;
+}
+
+.video-box video
+{
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+    background-color: black;
+}
+
+.video-box p
+{
+    margin-top: 0;
+}
+
+/* Weather: four seasons in a grid, one T line color each */
+.season-grid
+{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.season
+{
+    background-color: var(--rail);
+    padding: 16px 18px;
+    border-top: 8px solid var(--blue);
+}
+
+.season:nth-child(2) { border-top-color: var(--green); }
+.season:nth-child(3) { border-top-color: var(--orange); }
+.season:nth-child(4) { border-top-color: var(--red); }
+
+.season h3
+{
+    margin-top: 0;
+    font-size: 19px;
+}
+
+.season p
+{
+    font-size: 16px;
+}
+
+/* Google Map */
+.map
+{
+    width: 100%;
+    height: 360px;
+    border: 0;
+    border-radius: 4px;
+}
