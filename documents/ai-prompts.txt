@@ -8,7 +8,6 @@ These are simple English paraphrases of what I asked. They are not an exact copy
 
 Planning
 - Read the signature project rubric and tell me what my site needs.
-- Look at my mid-term "My Boston" site and my professor's comments, and make the site better.
 
 Content
 - Add real hours and ticket prices to the attractions table, using each attraction's official website.
